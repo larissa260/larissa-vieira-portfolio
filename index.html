@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Portfólio - Larissa Vieira</title>
+
+<style>
+
+/* ==========================
+RESET
+========================== */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+/* ==========================
+CORES DO SITE
+========================== */
+
+:root{
+
+--laranja:#ff7a00;
+--branco:#ffffff;
+--preto:#222222;
+--cinza:#f5f5f5;
+
+}
+
+body{
+
+background:var(--cinza);
+color:var(--preto);
+transition:.4s;
+
+}
+
+/* Tema escuro */
+
+body.dark{
+
+background:#1f1f1f;
+color:white;
+
+}
+
+/* ==========================
+MENU
+========================== */
+
+header{
+
+position:fixed;
+width:100%;
+top:0;
+left:0;
+background:var(--laranja);
+z-index:999;
+
+}
+
+nav{
+
+max-width:1200px;
+margin:auto;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:18px;
+
+}
+
+.logo{
+
+color:white;
+font-size:24px;
+font-weight:bold;
+
+}
+
+nav ul{
+
+display:flex;
+list-style:none;
+gap:25px;
+
+}
+
+nav a{
+
+text-decoration:none;
+color:white;
+font-weight:bold;
+transition:.3s;
+
+}
+
+nav a:hover{
+
+opacity:.8;
+
+}
+
+#menuBtn{
+
+display:none;
+
+}
+
+#tema{
+
+background:white;
+color:var(--laranja);
+border:none;
+padding:8px 12px;
+border-radius:5px;
+cursor:pointer;
+
+}
+
+/* ==========================
+SEÇÕES
+========================== */
+
+section{
+
+min-height:100vh;
+max-width:1100px;
+margin:auto;
+padding:120px 30px 60px;
+
+}
+
+h1{
+
+color:var(--laranja);
+margin-bottom:20px;
+
+}
+
+p{
+
+font-size:18px;
+line-height:30px;
+
+}
+
+/* ==========================
+SOBRE
+========================== */
+
+#sobre{
+
+display:flex;
+flex-direction:column;
+justify-content:center;
+
+}
+
+/* ==========================
+FORMAÇÃO
+========================== */
+
+.card{
+
+background:white;
+padding:25px;
+border-radius:10px;
+margin-top:20px;
+box-shadow:0 5px 15px rgba(0,0,0,.08);
+
+}
+
+body.dark .card{
+
+background:#2c2c2c;
+
+}
+
+/* ==========================
+PORTFÓLIO
+========================== */
+
+.botao{
+
+display:inline-block;
+margin-top:25px;
+background:var(--laranja);
+color:white;
+padding:14px 20px;
+text-decoration:none;
+border-radius:8px;
+
+}
+
+/* ==========================
+FORMULÁRIO
+========================== */
+
+form{
+
+max-width:600px;
+display:flex;
+flex-direction:column;
+gap:15px;
+
+}
+
+input,textarea{
+
+padding:15px;
+border:1px solid #ccc;
+border-radius:8px;
+font-size:16px;
+
+}
+
+textarea{
+
+height:150px;
+resize:none;
+
+}
+
+button{
+
+background:var(--laranja);
+color:white;
+border:none;
+padding:15px;
+border-radius:8px;
+cursor:pointer;
+font-size:16px;
+
+}
+
+#mensagemSucesso{
+
+display:none;
+margin-top:20px;
+background:#18a558;
+color:white;
+padding:15px;
+border-radius:8px;
+
+}
+
+/* ==========================
+RODAPÉ
+========================== */
+
+footer{
+
+text-align:center;
+padding:30px;
+background:var(--laranja);
+color:white;
+
+}
+
+/* ==========================
+RESPONSIVO
+========================== */
+
+@media(max-width:768px){
+
+nav{
+
+flex-wrap:wrap;
+
+}
+
+#menuBtn{
+
+display:block;
+background:white;
+color:var(--laranja);
+padding:8px 12px;
+border:none;
+border-radius:5px;
+cursor:pointer;
+
+}
+
+nav ul{
+
+display:none;
+width:100%;
+flex-direction:column;
+margin-top:20px;
+gap:15px;
+
+}
+
+nav ul.show{
+
+display:flex;
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<nav>
+
+<div class="logo">
+
+Larissa Vieira
+
+</div>
+
+<button id="menuBtn">
+
+☰ Menu
+
+</button>
+
+<ul id="menu">
+
+<li><a href="#sobre">Sobre Mim</a></li>
+
+<li><a href="#formacao">Formação</a></li>
+
+<li><a href="#portfolio">Portfólio</a></li>
+
+<li><a href="#contato">Contato</a></li>
+
+<li>
+
+<button id="tema">
+
+🌙 Tema
+
+</button>
+
+</li>
+
+</ul>
+
+</nav>
+
+</header>
+
+<section id="sobre">
+
+<h1>Sobre Mim</h1>
+
+<p>
+
+Olá, me chamo <strong>Larissa Vieira</strong>, tenho 27 anos e sou apaixonada por tecnologia.
+
+Amo passar os momentos livres na academia, fazendo atividade física e cuidando da saúde e da mente.
+
+Estou cursando Engenharia de Software e busco constantemente novos conhecimentos para evoluir profissionalmente.
+
+</p>
+
+</section>
+
+<section id="formacao">
+
+<h1>Formação</h1>
+
+<div class="card">
+
+<p>
+
+📚 Atualmente curso Engenharia de Software na Universidade UNINTER - Araraquara.
+
+</p>
+
+<br>
+
+<p>
+
+🌎 Também iniciei um curso de Inglês para aprimorar o aprendizado das linguagens de programação e aumentar minhas oportunidades no mercado de trabalho.
+
+</p>
+
+</div>
+
+</section>
+
+<section id="portfolio">
+
+<h1>Portfólio</h1>
+
+<p>
+
+Conheça um dos meus projetos publicados no GitHub.
+
+</p>
+
+<a class="botao"
+href="https://github.com/larissa260/meu-site-pessoal-.git"
+target="_blank">
+
+Acessar Projeto
+
+</a>
+
+</section>
+
+<section id="contato">
+
+<h1>Contato</h1>
+
+<form id="formulario">
+
+<input
+type="text"
+id="nome"
+placeholder="Nome">
+
+<input
+type="email"
+id="email"
+placeholder="E-mail">
+
+<textarea
+id="mensagem"
+placeholder="Digite sua mensagem"></textarea>
+
+<button type="submit">
+
+Enviar Mensagem
+
+</button>
+
+</form>
+
+<div id="mensagemSucesso">
+
+Mensagem enviada com sucesso!
+
+<br><br>
+
+E-mails para contato:
+
+<br>
+
+Larissa_vcd@hotmail.com
+
+<br>
+
+lv24243@gmail.com
+
+</div>
+
+</section>
+
+<footer>
+
+<p>
+
+© 2026 - Portfólio de Larissa Vieira
+
+</p>
+
+</footer>
+
+<script>
+
+/* ==========================================
+MENU RESPONSIVO
+========================================== */
+
+const menuBtn = document.getElementById("menuBtn");
+
+const menu = document.getElementById("menu");
+
+menuBtn.addEventListener("click",function(){
+
+menu.classList.toggle("show");
+
+});
+
+/* ==========================================
+TEMA CLARO/ESCURO
+========================================== */
+
+const tema = document.getElementById("tema");
+
+tema.addEventListener("click",function(){
+
+document.body.classList.toggle("dark");
+
+});
+
+/* ==========================================
+VALIDAÇÃO DO FORMULÁRIO
+========================================== */
+
+const formulario = document.getElementById("formulario");
+
+formulario.addEventListener("submit",function(event){
+
+event.preventDefault();
+
+/* Captura os valores */
+
+let nome = document.getElementById("nome").value.trim();
+
+let email = document.getElementById("email").value.trim();
+
+let mensagem = document.getElementById("mensagem").value.trim();
+
+/* Expressão regular para validar e-mail */
+
+let validarEmail = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+/* Verifica campos vazios */
+
+if(nome=="" || email=="" || mensagem==""){
+
+alert("Preencha todos os campos.");
+
+return;
+
+}
+
+/* Verifica formato do e-mail */
+
+if(!validarEmail.test(email)){
+
+alert("Digite um e-mail válido.");
+
+return;
+
+}
+
+/* Exibe confirmação */
+
+document.getElementById("mensagemSucesso").style.display="block";
+
+/* Limpa formulário */
+
+formulario.reset();
+
+});
+
+</script>
+
+</body>
+</html>
